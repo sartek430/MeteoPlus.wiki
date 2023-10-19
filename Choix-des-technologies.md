@@ -1,21 +1,21 @@
 # Framework JS 
- Next + ts 
+ React + ts + Vite
 
 # Maquette 
  Figma
 
 # Style
- Tailwind CSS
+ Chakra ui, react icons, chakra icons
 
 # Backlog
  Github Project
 
 # BDD
- SqlLite
+ MySql
 
 # animation (peut être)
  Framer motion
 
 # Pipeline CI/CD
- Fly.io
+ Fly.io (backend) github Action(frontend)
 
